@@ -1,0 +1,92 @@
+{
+  "tool": "holomend",
+  "version": "0.1.0",
+  "command": "mend",
+  "source_kind": "video",
+  "input": "docs\\demo.mp4",
+  "matte": {
+    "mode": "key",
+    "tolerance": null
+  },
+  "video": {
+    "width": 480,
+    "height": 600,
+    "fps": 12.0,
+    "frames": 24
+  },
+  "parameters": {
+    "resolution": 160,
+    "threshold": 0.5,
+    "direction": 1,
+    "smooth_iterations": 12,
+    "title": "灯守",
+    "title_en": "LANTERN KEEPER",
+    "badge": "RECONSTRUCTED"
+  },
+  "turntable": {
+    "width": 480,
+    "height": 600,
+    "cx": 239.5,
+    "v_mid": 280.0,
+    "scale": 212.77777777777777,
+    "axis_x": 239.5,
+    "silhouette_count": 24,
+    "cell": 0.011291196610670476,
+    "origin": [
+      -0.738347,
+      -0.914587,
+      -0.758347
+    ],
+    "shape": [
+      132,
+      163,
+      136
+    ],
+    "resolution": 160
+  },
+  "mesh": {
+    "voxel_count": 614340,
+    "lattice": [
+      132,
+      163,
+      136
+    ],
+    "raw_vertices": 78366,
+    "vertices": 78366,
+    "triangles": 156800,
+    "edges": 235156,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 44,
+    "watertight": true,
+    "two_manifold": false,
+    "boundary_quads_skipped": 0,
+    "signed_volume": 0.883944,
+    "smooth_iterations": 12,
+    "seconds_voxel": 17.81,
+    "seconds_total": 24.83,
+    "note": "visual hull from silhouettes: concave details not seen in any outline are approximated"
+  },
+  "outputs": {
+    "glb": {
+      "path": "model.glb",
+      "bytes": 5017460
+    },
+    "obj": {
+      "path": "model.obj",
+      "bytes": 13112176
+    },
+    "ply": {
+      "path": "model.ply",
+      "bytes": 3214162
+    },
+    "studio": {
+      "path": "studio.html",
+      "bytes": 6894254
+    }
+  },
+  "seconds_total": 57.23,
+  "notes": [
+    "visual hull from silhouettes — occluded concavities are filled by the hull",
+    "colours are blended from original frames at facing vertices; this is not a learned generative model"
+  ]
+}

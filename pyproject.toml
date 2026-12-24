@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "holomend"
+version = "0.1.0"
+description = "Mend a turntable video into a pocket-sized 3D spirit — pure NumPy silhouette carving, vertex paint and an offline studio."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "passlife02" }]
+keywords = ["3d-reconstruction", "visual-hull", "photogrammetry", "turntable", "creative-coding", "numpy"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = ["numpy>=1.24", "Pillow>=9.5"]
+
+[project.optional-dependencies]
+ai = ["rembg>=2.0", "onnxruntime>=1.16"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+holomend = "holomend.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["holomend*"]
+
+[tool.setuptools.package-data]
+holomend = ["assets/*.js", "assets/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,35 @@
+{
+  "tool": "holomend",
+  "version": "0.1.0",
+  "input": "examples\\damaged.ply",
+  "before": {
+    "vertices": 78366,
+    "triangles": 155645,
+    "edges": 233480,
+    "boundary_edges": 111,
+    "nonmanifold_edges": 43,
+    "degenerate_triangles": 0,
+    "closed": false,
+    "two_manifold": false
+  },
+  "after": {
+    "vertices": 77845,
+    "triangles": 155756,
+    "edges": 233591,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 43,
+    "degenerate_triangles": 0,
+    "closed": true,
+    "two_manifold": false
+  },
+  "degenerate_removed": 0,
+  "holes_found": 1,
+  "holes_filled": 1,
+  "holes_left": 0,
+  "hole_sizes": [
+    111
+  ],
+  "vertices_added": 1,
+  "triangles_added": 111,
+  "method": "oriented centroid fan per boundary loop"
+}
